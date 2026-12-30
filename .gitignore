@@ -1,0 +1,10 @@
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Logs and desktop metadata
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
